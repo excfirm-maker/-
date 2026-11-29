@@ -1,0 +1,5 @@
+/* Restore the approved v55 hero; retain the white main-page canvas. */
+body.why-home{--paper:#fff;--wash:#fff;--line:#dedede;background:#fff}
+.why-home .hero,.why-home .digital-section,.why-home .contact-section{background:#fff}
+.why-home .digital-section{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){.why-home{scroll-behavior:auto}.why-home *,.why-home *:before,.why-home *:after{animation:none!important;transition:none!important}.why-home .circle{transform:none!important}}
